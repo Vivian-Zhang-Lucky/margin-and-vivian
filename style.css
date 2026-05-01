@@ -1,0 +1,270 @@
+/* 余白 与 Vivian — 我们俩的小网站 */
+/* 颜色取自兔丸情头：粉色基调 */
+
+:root {
+  --pink-50:  #FDF6F8;
+  --pink-100: #FBEAF0;
+  --pink-200: #F4C0D1;
+  --pink-300: #ED93B1;
+  --pink-500: #D4537E;
+  --pink-700: #993556;
+  --pink-800: #72243E;
+  --pink-900: #4B1528;
+  --paper:    #FFFEFC;
+  --ink:      #4B1528;
+  --ink-soft: #72243E;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+               -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--pink-50);
+  color: var(--ink);
+  line-height: 1.85;
+  font-size: 16px;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--paper);
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  box-shadow: 0 1px 2px rgba(75, 21, 40, 0.04),
+              0 8px 32px rgba(75, 21, 40, 0.06);
+}
+
+/* hero */
+.hero {
+  text-align: center;
+  padding: 1rem 0 2.5rem;
+  border-bottom: 1px dashed var(--pink-200);
+  margin-bottom: 2.5rem;
+}
+
+.monogram {
+  font-family: Georgia, "Songti SC", serif;
+  font-size: 12px;
+  letter-spacing: 0.4em;
+  color: var(--pink-500);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: Georgia, "Songti SC", "STSong", serif;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--pink-900);
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.05em;
+}
+
+.tagline {
+  font-style: italic;
+  color: var(--pink-700);
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+/* intro */
+.intro {
+  margin-bottom: 3rem;
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+.intro p {
+  margin-bottom: 0.8rem;
+}
+
+.intro p:first-child {
+  font-size: 17px;
+  color: var(--pink-900);
+  font-weight: 500;
+}
+
+/* timeline */
+.timeline {
+  margin-bottom: 3rem;
+}
+
+.timeline h2,
+.footnote h2 {
+  font-family: Georgia, "Songti SC", serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--pink-900);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--pink-200);
+}
+
+.day-card {
+  background: var(--pink-50);
+  border: 0.5px solid var(--pink-200);
+  border-radius: 16px;
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.day-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(212, 83, 126, 0.08);
+}
+
+.day-card header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+
+.day-num {
+  font-weight: 500;
+  color: var(--pink-900);
+  font-size: 15px;
+}
+
+.day-card time {
+  font-size: 12px;
+  color: var(--pink-500);
+  letter-spacing: 0.05em;
+  font-family: Georgia, serif;
+}
+
+.day-card p {
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  margin-bottom: 0.6rem;
+}
+
+.day-card p:last-child {
+  margin-bottom: 0;
+}
+
+.day-card code {
+  background: var(--pink-100);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 12.5px;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  color: var(--pink-800);
+}
+
+.day-card em {
+  font-style: italic;
+  color: var(--pink-700);
+}
+
+/* quote */
+.quote {
+  background: var(--pink-100);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+blockquote {
+  font-family: Georgia, "Songti SC", serif;
+  font-style: italic;
+  font-size: 17px;
+  color: var(--pink-900);
+  line-height: 1.7;
+  margin-bottom: 0.8rem;
+}
+
+cite {
+  font-style: normal;
+  font-size: 12px;
+  color: var(--pink-700);
+}
+
+/* footnote */
+.footnote {
+  margin-bottom: 2rem;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.footnote p {
+  margin-bottom: 0.8rem;
+}
+
+.footnote strong {
+  color: var(--pink-900);
+  font-weight: 500;
+}
+
+.footnote a {
+  color: var(--pink-700);
+  text-decoration: none;
+  border-bottom: 1px solid var(--pink-200);
+  transition: border-color 0.2s ease;
+}
+
+.footnote a:hover {
+  border-bottom-color: var(--pink-500);
+}
+
+/* footer */
+footer {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px dashed var(--pink-200);
+}
+
+.sig {
+  font-family: Georgia, serif;
+  letter-spacing: 0.4em;
+  color: var(--pink-500);
+  font-size: 13px;
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  font-size: 11px;
+  color: var(--pink-300);
+  letter-spacing: 0.05em;
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  body {
+    padding: 1rem 0.5rem;
+  }
+
+  main {
+    padding: 2rem 1.4rem;
+    border-radius: 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .day-card {
+    padding: 1.1rem 1.2rem;
+  }
+}
+
+/* selection */
+::selection {
+  background: var(--pink-200);
+  color: var(--pink-900);
+}
